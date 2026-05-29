@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ApexPlanet Task 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>ApexPlanet Task 2</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Tasks</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <!-- Contact Form -->
+    <div class="card">
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name" placeholder="Enter Your Name">
+
+            <input type="email" id="email" placeholder="Enter Your Email">
+
+            <textarea id="message" placeholder="Enter Message"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </div>
+
+    <!-- To Do List -->
+    <div class="card">
+        <h2>To-Do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter Task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
